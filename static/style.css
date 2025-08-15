@@ -1,0 +1,19 @@
+body {
+    font-family: sans-serif;
+    background: #111;
+    color: #eee;
+}
+
+.graph-container {
+    margin: 20px;
+}
+
+canvas {
+    background: #222;
+    display: block;
+}
+
+.value {
+    margin-top: 5px;
+    font-size: 0.9em;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Live Stats</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <h1>Live Stats</h1>
+        <button id="toggleBtn">Pause</button>
+        <select id="timeframeSelect">
+            <option value="20">20s</option>
+            <option value="60">1m</option>
+            <option value="300">5m</option>
+            <option value="600">10m</option>
+            <option value="1800">30m</option>
+            <option value="3600">1h</option>
+        </select>
+        <label for="refreshRange">Refresh interval (ms): <span id="refreshValue"></span></label>
+        <input type="range" id="refreshSelector" min="50" max="5000" step="50">
+        <div id="graphs"></div>
+        <script src="/static/graph.js"></script>
+    </body>
+</html>
