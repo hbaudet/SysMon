@@ -1,0 +1,13 @@
+{
+    "monitors": [
+        {
+            "id": "cpu",
+            "update_interval": 1000
+        },
+        {
+            "id": "nvidia_gpu",
+            "update_interval": 4200
+        }
+    ],
+    "port": 8080
+}
