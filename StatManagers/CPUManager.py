@@ -11,4 +11,6 @@ class CPUManager(AStatManager):
         temps = psutil.sensors_temperatures()
         if "coretemp" in temps:
             cpu_temp = temps["coretemp"][0].current
+        elif "k10temp" in temps:
+            cpu_temp = temps["k10temp"][0].current
         return {"Load per Core": cpu_per_core, "Temperature": cpu_temp}

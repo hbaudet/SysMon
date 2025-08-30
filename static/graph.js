@@ -153,7 +153,7 @@ async function fetchStats() {
 
 function fetchFromWS() {
     try {
-        socket = new WebSocket("ws://localhost:8080/live_stats");
+        socket = new WebSocket("ws://" + location.host + "/live_stats");
     }
     catch (err) {
         stopFetching();
